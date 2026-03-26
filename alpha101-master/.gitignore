@@ -1,0 +1,7 @@
+# Python-generated files
+*.feather
+__pycache__/
+.venv/
+.idea/
+.vscode/
+*.log
